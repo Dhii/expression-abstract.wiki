@@ -8,7 +8,7 @@
 
 The [`AbstractOperatorExpression`][1] is a variant of the [`AbstractBufferedExpression`][4] class that declares an [`_operator($left, $right, $ctx)`][5] method. This class is useful for expressions that represent operators that accept two terms.
 
-The [`AbstractLeftAssocOperatorExpression`][2] and [`Dhii\Expression\Expression\AbstractRightAssocOperatorExpression`][3] classes are more specific versions that represent operator expressions for left associative and right associative operators respectively.
+The [`AbstractLeftAssocOperatorExpression`][2] and [`AbstractRightAssocOperatorExpression`][3] classes are more specific versions that represent operator expressions for left associative and right associative operators respectively.
 
 ## Evaluation
 
