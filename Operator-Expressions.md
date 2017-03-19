@@ -36,8 +36,8 @@ For a right-associative expression, the terms are first reversed. The `$right` p
 
 **Note:** The [`AbstractOperatorExpression`][1] and [`AbstractBufferedExpression`][4] classes behave as left associative operator expressions by default.
 
-[1]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractOperatorExpression.php
-[2]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractLeftAssocOperatorExpression.php
-[3]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractRightAssocOperatorExpression.php
-[4]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractBufferedExpression.php
-[5]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractOperatorExpression.php#L35
+[1]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractOperatorExpression.php
+[2]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractLeftAssocOperatorExpression.php
+[3]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractRightAssocOperatorExpression.php
+[4]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractBufferedExpression.php
+[5]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractOperatorExpression.php#L35
