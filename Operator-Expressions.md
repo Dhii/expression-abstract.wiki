@@ -12,31 +12,29 @@ The [`AbstractLeftAssocOperatorExpression`][2] and [`AbstractRightAssocOperatorE
 
 ## Evaluation
 
-Both left and right associative variants evaluate using a buffer under the hood. Therefore, for an expression with `n` terms, the `_operator()` method is called `n - 1` times. After each call, the `$left` parameter will consist of the current accumulated buffer value.
+Both left and right associative variants evaluate using a buffer under the hood. Therefore, for an expression with `n` terms, the `_operator()` method is called `n - 1` times.
 
-Consider an exponentiation expression with the terms `[2, 3, 4]`.
+Consider an exponentiation expression with the terms `[2, 3, 4]`:
 
-For a left-associative expression, the `_operator()` method will be called as follows:
+### Left Associative Operators
+
+The `$left` parameter of the `_operator()` method will have the value of the currently accumulated buffer value.
 
 * Terms: `[2, 3, 4]`
+* buffer initialized as evaluation of `2`
 * `_operator(2, 3)` which gives `8`
 * `_operator(8, 4)` which gives `4096`
 
-For a right-associative expression, the terms are first reversed and the `_operator()` method will be called as follows:
+### Right Associative Operators
+
+For a right-associative expression, the terms are first reversed. The `$right` parameter will have the value of the currently accumulated buffer value.
 
 * Reversed terms: `[4, 3, 2]`
-* `_operator(4, 3)` which gives `64`
-* `_operator(64, 2)` which gives `4096`
+* buffer initialized as evaluation of `4`
+* `_operator(3, 4)` which gives `64`
+* `_operator(2, 64)` which gives `4096`
 
-**Notes:**
-
-1. The [`AbstractOperatorExpression`][1] and [`AbstractBufferedExpression`][4] classes behave as left associative operator expressions by default.
-
-2. Implementations are not limited to processing the left operand "onto" the right operand. In fact, the above exponentiation examples are both incorrect. The correct solution is to use a right associative operator expression which, instead of performing `left^right`, returns `right^left`:
-
-* Reversed terms: `[4, 3, 2]`
-* `_operator(4, 3)` which gives `3^4 = 81`
-* `_operator(81, 2)` which gives `2 ^ 81 = 2.4178516392293E+24`
+**Note:** The [`AbstractOperatorExpression`][1] and [`AbstractBufferedExpression`][4] classes behave as left associative operator expressions by default.
 
 [1]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractOperatorExpression.php
 [2]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractLeftAssocOperatorExpression.php
