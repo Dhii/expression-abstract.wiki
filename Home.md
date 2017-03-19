@@ -1,10 +1,8 @@
-Welcome to the `espresso-abstract` wiki!
+Welcome to the `expression-abstract` wiki!
 
 ***
 
-## Contents:
-
-### Expressions
+## Expressions
 
 * [Abstract Expression]
 * [Abstract Buffered Expression]
