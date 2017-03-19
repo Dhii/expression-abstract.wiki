@@ -20,8 +20,8 @@ The [`_updateBuffer($buffer, $next, $ctx)`][2], as mentioned above, should take 
 
 The [`_defaultValue($ctx)`][3] method comes into effect when an expression has less than [`AbstractBufferedExpression::MIN_TERMS`][4] terms. The method should return the value that the expression evaluates to in such cases, or throw an [`EvaluationExceptionInterface`][5] instance.
 
-[1]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/AbstractBufferedExpression.php
-[2]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractBufferedExpression.php#L125
-[3]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractBufferedExpression.php#L112
-[4]: https://github.com/Dhii/espresso-abstract/blob/release/0.1/src/Expression/AbstractBufferedExpression.php#L25
+[1]: https://github.com/Dhii/espresso-abstract/blob/master/src/AbstractBufferedExpression.php
+[2]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractBufferedExpression.php#L125
+[3]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractBufferedExpression.php#L112
+[4]: https://github.com/Dhii/espresso-abstract/blob/master/src/Expression/AbstractBufferedExpression.php#L25
 [5]: https://github.com/Dhii/evaluable-interface/blob/master/src/EvaluationExceptionInterface.php
